@@ -1,4 +1,3 @@
-# CruxC2 Shell Interface
 
 Once a CruxAgent connects to the CruxServer, the CruxServer will present its operator with the CruxC2 Shell interface.
 
